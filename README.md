@@ -1,5 +1,3 @@
-# NHL-Stenden-CVDS-Admission-Assignments
-
 # NHL Stenden – Computer Vision and Data Science Admission Exercises
 
 ## Overview
